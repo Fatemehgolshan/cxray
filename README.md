@@ -87,8 +87,9 @@ cxray-public/
                         to install when (see also docker/README_PIN.md)
   real-hardware/        bandwidth-latency.csv — measured CZ120 curve used as
                         the gray reference in Fig. 2 (not generated)
-  paper-data/           checked-in reference CSVs/JSON for the gray overlays
-                        (hardware Fig. 2 + published Figs. 9–11 curves)
+  paper-data/           reference CSVs/JSON, regenerated from reproduce.sh
+                        outputs (Figs. 2, 9, 10, 11). Authoritative values are
+                        the outputs/csv/ files from your own reproduce.sh run.
   artifact/
     plot_ae.py          paper-style renderer (CSV -> PNG)
     reference/          golden figures: the 12 repro PNGs + table PNG that
