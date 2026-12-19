@@ -287,6 +287,13 @@ MAPE, loaded-regime envelope vs `validation/golden/paper_data.json`.
 
 - Fig. 2 MAPE badges are flat-regime only (HW points within base + 35 ns
   define the flat BW range), matching the paper's stated definition.
+- Fig. 2 panels (a) and (c) show analytical M/D/1 queueing curves derived
+  from CXRay's timing parameters (66.7 ns read and 74.2 ns mixed DRAM
+  service, across 32 banks), not individual trace-driven runs, so they
+  cannot be checked point-by-point against the Read/Mixed rows in
+  `outputs/csv/fig02_calibration.csv`. Panel (b) shows trace-driven CXRay
+  simulation results and can be checked directly against the Write rows
+  in that CSV (the same points as in `outputs/csv/bw_sweep_cxray.json`).
 - Fig. 4/7 use the closed-loop multicore tier (one outstanding miss per
   core, unconstrained credits, default DRAM backend) — the paper's V4
   methodology. CXL 4.0 is simulated directly (the paper derived it

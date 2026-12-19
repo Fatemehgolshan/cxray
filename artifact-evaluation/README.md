@@ -32,6 +32,10 @@ for apt only.
 - `reproduce.sh` resume: killing and rerunning continues from stamps in
   `artifact/work/` (each stage prints `[done] <stage>`; the run ends with
   `ALL DONE`). Fig. 10 is a placeholder under `--smoke` only (E3B skipped).
+- Fig. 2 panels (a) and (c) show analytical M/D/1 queueing curves derived
+  from CXRay's timing parameters, while panel (b) shows trace-driven
+  simulation results. Only panel (b) can be checked directly against the
+  sweep CSV (`outputs/csv/fig02_calibration.csv`).
 
 ## Measured stage times
 
